@@ -1,4 +1,4 @@
-## Start
+## First Step
 Tap **Use this template** on the source repository (upper-right green button).
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-install-1.png)
 
