@@ -2,7 +2,7 @@
 Go to the file index.html in the `docs` folder of your repository
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-1.png)
 
-## Step 2: Use Template
+## Step 2: View 'index'html' File
 Tap the **Pencil Icon** (top left-hand toolbar area) to start the editor
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-2.png)
 
