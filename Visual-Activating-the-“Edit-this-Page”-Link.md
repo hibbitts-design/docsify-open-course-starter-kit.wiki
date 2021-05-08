@@ -10,6 +10,6 @@ Tap on the file 'index.html' in the `docs` folder of your repository.
 Once you are viewing your 'index.html' file tap the Edit (Pencil) icon in the upper-right.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-3.png)
 
-Step 4: Paste GitHub Repo URL and Tap 'Commit changes'
+## Step 4: Paste GitHub Repo URL and Tap 'Commit changes'
 4. Find the line `var yourRepoURL = '';` and enter the URL of your own GitHub Repository in between the two quotes and then scroll down to the bottom of the page and tap the **Commit changes** button to save your changes
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-4.png)
