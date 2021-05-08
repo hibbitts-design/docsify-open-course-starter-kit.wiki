@@ -3,7 +3,7 @@ Viewing the top-level of your GitHub Repository, copy the URL and then tap on th
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-1.png)
 
 ## Step 2: View 'index.html' File
-View the file 'index.html' in the `docs` folder of your repository.
+Tap on the file 'index.html' in the `docs` folder of your repository.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-2.png)
 
 ## Step 3: Tap the Edit Icon Button
