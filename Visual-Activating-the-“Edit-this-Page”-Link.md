@@ -1,15 +1,15 @@
 ## Step 1: Copy GitHub Repo URL and Open 'docs' Folder
-Go to the file index.html in the `docs` folder of your repository
+Viewing the top-level of your GitHub Repository, copy the URL and then open the 'docs' folder.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-1.png)
 
-## Step 2: View 'index'html' File
-Tap the **Pencil Icon** (top left-hand toolbar area) to start the editor
+## Step 2: View 'index.html' File
+View the file 'index.html' in the `docs` folder of your repository.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-2.png)
 
-## Step 3: Use Template
-Find the line `var yourRepoURL = '';` and enter the URL of your own GitHub Repository in between the two quotes. For example, `var yourRepoURL = 'https://github.com/YourGitHubUsername/YourRepositoryName/tree/main/docs'`.
+## Step 3: Tap the Edit Icon Button
+Once you are viewing your 'index.html' file tap the Edit (Pencil) icon in the upper-right.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-3.png)
 
-Step 4: Use Template
-4. Scroll down to the bottom of the page and tap the **Commit changes** button to save your changes
+Step 4: Paste GitHub Repo URL and Tap 'Commit changes'
+4. Find the line `var yourRepoURL = '';` and enter the URL of your own GitHub Repository in between the two quotes and then scroll down to the bottom of the page and tap the **Commit changes** button to save your changes
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-4.png)
