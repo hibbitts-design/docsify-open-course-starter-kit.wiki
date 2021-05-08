@@ -1,4 +1,4 @@
-## Step 1: Open Docs Folder
+## Step 1: Copy GitHub Repo URL and Open 'docs' Folder
 Go to the file index.html in the `docs` folder of your repository
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-1.png)
 
