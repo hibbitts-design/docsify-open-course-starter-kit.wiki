@@ -1,5 +1,5 @@
 ## Step 1: Copy GitHub Repo URL and Open 'docs' Folder
-Viewing the top-level of your GitHub Repository, copy the URL and then open the 'docs' folder.
+Viewing the top-level of your GitHub Repository, copy the URL and then tap on the 'docs' folder.
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-course-gitlink-1.png)
 
 ## Step 2: View 'index.html' File
